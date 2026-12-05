@@ -1,0 +1,13 @@
+{
+  "PotatoOrNot.Title": "Patata o no?",
+  "PotatoOrNot.BadTitle": "Patata economica",
+  "PotatoOrNot.BadDescription": "Se usi un portatile o un computer poco potente, scegli questa impostazione per ottenere le prestazioni migliori!",
+  "PotatoOrNot.MediumTitle": "Patata",
+  "PotatoOrNot.MediumDescription": "Hai un computer di fascia media: funziona ancora bene, ma comincia a sentire il peso degli anni.",
+  "PotatoOrNot.GoodTitle": "Patata premium",
+  "PotatoOrNot.GoodDescription": "Il tuo computer è decisamente di fascia alta.",
+  "PotatoOrNot.Selection": "Seleziona il livello di prestazioni del tuo computer:",
+  "PotatoOrNot.Accept": "OK",
+  "PotatoOrNot.SettingsName": "Configura le impostazioni di Potato Or Not",
+  "PotatoOrNot.SettingsLabel": "Apri la finestra"
+}
