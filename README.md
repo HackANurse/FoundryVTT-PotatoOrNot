@@ -26,7 +26,7 @@ If this independently maintained update is useful to you, you can [buy HackANurs
 
 The GitHub repository should contain `module.json` at its root. To install manually, copy these files into `{Foundry user data}/Data/modules/potato-or-not/` and enable the module in a world.
 
-The [HackANurse fork](https://github.com/HackANurse/FoundryVTT-PotatoOrNot) builds and publishes its release through `.github/workflows/main.yml`. The release package includes only the module source files listed in `scripts/build-release.py`; original image assets in the fork are excluded. The current release is tagged `v0.6.1`. Install it with `https://github.com/HackANurse/FoundryVTT-PotatoOrNot/releases/latest/download/module.json`.
+The [HackANurse fork](https://github.com/HackANurse/FoundryVTT-PotatoOrNot) builds and publishes its release through `.github/workflows/main.yml`. The release package includes only the module source files listed in `scripts/build-release.py`; original image assets in the fork are excluded. The current release is tagged `v0.6.2`. Install it with `https://github.com/HackANurse/FoundryVTT-PotatoOrNot/releases/latest/download/module.json`.
 
 For a manual rebuild, run `POTATO_OR_NOT_REPO=HackANurse/FoundryVTT-PotatoOrNot python3 scripts/build-release.py` from the repository root and upload `dist/module.json` and `dist/module.zip` to a matching GitHub release.
 
