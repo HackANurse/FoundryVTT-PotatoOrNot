@@ -24,8 +24,8 @@ class PotatoOrNotHandler {
         }
 
         game.settings.registerMenu("potato-or-not", "potato-or-not", {
-            name: "Set Up Potato Settings",
-            label: "Show Dialog",
+            name: game.i18n.localize("PotatoOrNot.SettingsName"),
+            label: game.i18n.localize("PotatoOrNot.SettingsLabel"),
             icon: "fas fa-potato",
             type: PotatoOrNotApplication,
             restricted: false
