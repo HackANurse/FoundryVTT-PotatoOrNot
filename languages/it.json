@@ -7,5 +7,7 @@
   "PotatoOrNot.GoodTitle": "Patata premium",
   "PotatoOrNot.GoodDescription": "Il tuo computer è decisamente di fascia alta.",
   "PotatoOrNot.Selection": "Seleziona il livello di prestazioni del tuo computer:",
-  "PotatoOrNot.Accept": "OK"
+  "PotatoOrNot.Accept": "OK",
+  "PotatoOrNot.SettingsName": "Configura le impostazioni di Potato Or Not",
+  "PotatoOrNot.SettingsLabel": "Apri la finestra"
 }
